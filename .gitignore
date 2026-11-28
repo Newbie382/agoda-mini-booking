@@ -1,0 +1,9 @@
+# Node.js / React
+node_modules
+dist/
+.env
+
+# C# / .NET
+bin/
+obj/
+.vs/
